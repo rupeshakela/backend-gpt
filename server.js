@@ -40,6 +40,12 @@ const connectDB=async()=>{
         console.log("Failed to connect "+err);
     }
 }
+app.get("/test",async(req,res)=>{
+    res.json({
+        msg:"test was successfull"
+    })
+});
+
 // app.post("/test",async(req,res)=>{
 
 //     const options={
