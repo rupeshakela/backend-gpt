@@ -42,7 +42,7 @@ const connectDB=async()=>{
 }
 app.get("/test",async(req,res)=>{
     res.json({
-        msg:"This is fina checkup after that i am not going to check Ok"
+        msg:"This is fina checkup after that i am not going to check Ok this is final ok"
     })
 });
 
